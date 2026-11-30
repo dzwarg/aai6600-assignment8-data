@@ -50,6 +50,8 @@ This contains a list of 9 simulated relief shelters around the study area. Each 
 
 The geographic data included in `*.osm` files is derived from [OpenStreetMap](https://www.openstreetmap.org/copyright) (© OpenStreetMap contributors) and is licensed under the [Open Data Commons Open Database License (ODbL) 1.0](https://opendatacommons.org).
 
+A copy of the ODBL is available at [ODBL-LICENSE](./ODBL-LICENSE).
+
 # Date
 
 These files were retrieved on 2026-11-30.
