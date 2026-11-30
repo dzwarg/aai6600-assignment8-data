@@ -1,0 +1,15 @@
+{
+"type": "FeatureCollection",
+"name": "depots+fixednodes",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"name":"GA 6 and US 278 depot","elevation":29,"max_capaci":30,"current_ca":184,"osm_id":"1029986195"},"geometry":{"type":"Point","coordinates":[-84.6522186,33.8222585,0.0]}},
+{"type":"Feature","properties":{"name":"Cureton Drive Depot","elevation":19,"max_capaci":15,"current_ca":96,"osm_id":"44202560"},"geometry":{"type":"Point","coordinates":[-84.6413562,33.8275824,0.0]}},
+{"type":"Feature","properties":{"name":"Jones Road Depot","elevation":12,"max_capaci":15,"current_ca":96,"osm_id":"9150246"},"geometry":{"type":"Point","coordinates":[-84.624152,33.82517,0.0]}},
+{"type":"Feature","properties":{"name":"Virginia Drive Depot","elevation":35,"max_capaci":70,"current_ca":480,"osm_id":"9122739"},"geometry":{"type":"Point","coordinates":[-84.629295,33.817885,0.0]}},
+{"type":"Feature","properties":{"name":"Old Alabama Road Depot","elevation":40,"max_capaci":50,"current_ca":320,"osm_id":"731002146"},"geometry":{"type":"Point","coordinates":[-84.6281031,33.7991207,0.0]}},
+{"type":"Feature","properties":{"name":"Skyview Drive Depot","elevation":35,"max_capaci":14,"current_ca":80,"osm_id":"828697582"},"geometry":{"type":"Point","coordinates":[-84.6406078,33.7838734,0.0]}},
+{"type":"Feature","properties":{"name":"Crestmark Boulevard Depot","elevation":42,"max_capaci":50,"current_ca":328,"osm_id":"841234156"},"geometry":{"type":"Point","coordinates":[-84.6119608,33.7781032,0.0]}},
+{"type":"Feature","properties":{"name":"Creekside Overlook Depot","elevation":35,"max_capaci":40,"current_ca":280,"osm_id":"712988365"},"geometry":{"type":"Point","coordinates":[-84.6214061,33.813131400000017,0.0]}}
+]
+}
