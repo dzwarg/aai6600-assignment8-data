@@ -1,0 +1,16 @@
+{
+"type": "FeatureCollection",
+"name": "shelters+fixednodes",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"fid":1,"name":"Andrews","elev":35,"storage_capacity":5904,"population_capacity":184,"osm_id":"712297401","storage_0":736,"storage_target":1178},"geometry":{"type":"Point","coordinates":[-84.6215344,33.7846468]}},
+{"type":"Feature","properties":{"fid":2,"name":"Brown","elev":33,"storage_capacity":2952,"population_capacity":92,"osm_id":"9194178","storage_0":368,"storage_target":589},"geometry":{"type":"Point","coordinates":[-84.635978,33.775525]}},
+{"type":"Feature","properties":{"fid":3,"name":"Carl","elev":45,"storage_capacity":738,"population_capacity":30,"osm_id":"771841875","storage_0":120,"storage_target":192},"geometry":{"type":"Point","coordinates":[-84.6563587,33.7974575]}},
+{"type":"Feature","properties":{"fid":4,"name":"Dustin","elev":33,"storage_capacity":1417,"population_capacity":44,"osm_id":"807243391","storage_0":176,"storage_target":282},"geometry":{"type":"Point","coordinates":[-84.641834,33.8118596]}},
+{"type":"Feature","properties":{"fid":5,"name":"Eric","elev":50,"storage_capacity":7380,"population_capacity":332,"osm_id":"881000705","storage_0":1328,"storage_target":2125},"geometry":{"type":"Point","coordinates":[-84.6536239,33.8394032]}},
+{"type":"Feature","properties":{"fid":6,"name":"Fields","elev":48,"storage_capacity":3661,"population_capacity":111,"osm_id":"729875614","storage_0":444,"storage_target":710},"geometry":{"type":"Point","coordinates":[-84.630886,33.8483536]}},
+{"type":"Feature","properties":{"fid":7,"name":"Gregory","elev":62,"storage_capacity":2244,"population_capacity":74,"osm_id":"656645591","storage_0":296,"storage_target":474},"geometry":{"type":"Point","coordinates":[-84.6008311,33.8318749]}},
+{"type":"Feature","properties":{"fid":8,"name":"Henderson","elev":38,"storage_capacity":1063,"population_capacity":44,"osm_id":"1158621877","storage_0":176,"storage_target":282},"geometry":{"type":"Point","coordinates":[-84.6151232,33.816327]}},
+{"type":"Feature","properties":{"fid":9,"name":"Iris","elev":37,"storage_capacity":2893,"population_capacity":89,"osm_id":"829065023","storage_0":356,"storage_target":570},"geometry":{"type":"Point","coordinates":[-84.6139736,33.7974419]}}
+]
+}
