@@ -46,6 +46,10 @@ This contains a list of 8 simulated relied supply depots around the study area. 
 
 This contains a list of 9 simulated relief shelters around the study area. Each shelter is snapped to an OSM vertex, and the `osm_id` is the ID of the way the vertex is on.
 
+## Data & Licensing
+
+The geographic data included in `*.osm` files is derived from [OpenStreetMap](https://www.openstreetmap.org/copyright) (© OpenStreetMap contributors) and is licensed under the [Open Data Commons Open Database License (ODbL) 1.0](https://opendatacommons.org).
+
 # Date
 
 These files were retrieved on 2026-11-30.
